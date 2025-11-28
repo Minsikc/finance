@@ -1,0 +1,12 @@
+
+> stock-dashboard@0.0.0 dev
+> vite --host --force
+
+Forced re-optimization of dependencies
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  VITE v5.4.21  ready in 242 ms
+
+  ➜  Local:   http://localhost:5175/
+  ➜  Network: http://192.168.0.2:5175/
